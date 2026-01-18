@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中矿集团铊矿采矿系统 - 项目详情</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background-color: #0f172a; /* Slate 900 */
+            color: #e2e8f0; /* Slate 200 */
+        }
+        
+        .section-title {
+            position: relative;
+            padding-left: 1rem;
+        }
+        
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 4px;
+            height: 24px;
+            background-color: #10b981; /* Emerald 500 */
+            border-radius: 2px;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- 顶部导航 -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- 返回按钮 (假设您的主页是 index.html) -->
+                <a href="index.html" class="flex items-center text-slate-400 hover:text-white transition-colors">
+                    <i class="fas fa-arrow-left mr-2"></i>
+                    <span>返回作品集</span>
+                </a>
+                <span class="font-bold text-lg tracking-wider text-white">Project Detail</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <header class="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-900 to-slate-800 border-b border-slate-700">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-emerald-500/10 text-emerald-400 text-sm font-semibold mb-4 border border-emerald-500/20">
+                B端 · 数据可视化 · 采矿系统
+            </span>
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+                中矿集团铊矿采矿系统
+            </h1>
+            <p class="text-xl text-slate-400 max-w-2xl mx-auto">
+                重构传统矿业管理体验，打造集实时监控、智能调度与安全预警于一体的数字化矿山中枢。
+            </p>
+            
+            <div class="mt-8 flex justify-center gap-8 text-sm text-slate-500">
+                <div>
+                    <span class="block text-slate-300 font-medium">项目时间</span>
+                    <span>2023.08 - 2024.01</span>
+                </div>
+                <div>
+                    <span class="block text-slate-300 font-medium">我的角色</span>
+                    <span>UI/UX 设计主管</span>
+                </div>
+                <div>
+                    <span class="block text-slate-300 font-medium">平台</span>
+                    <span>Web / 大屏 / 手持终端</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-24">
+
+        <!-- 1. 项目背景与目标 -->
+        <section id="background">
+            <h2 class="text-2xl font-bold text-white mb-8 section-title">1. 项目背景与目标</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="w-10 h-10 bg-slate-700 rounded-lg flex items-center justify-center mb-4 text-emerald-400">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">背景痛点</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        原有系统界面陈旧（Win98风格），数据层级混乱，无法直观展示井下复杂的环境数据（铊浓度、瓦斯等）。在紧急情况下，调度员难以快速做出决策。
+                    </p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="w-10 h-10 bg-slate-700 rounded-lg flex items-center justify-center mb-4 text-emerald-400">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">设计目标</h3>
+                    <ul class="space-y-2 text-slate-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-emerald-500 mt-1 mr-2"></i>
+                            <span><b>提升效率：</b> 核心调度指令操作时间缩短 30%。</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-emerald-500 mt-1 mr-2"></i>
+                            <span><b>可视化：</b> 引入数字孪生，实现井下环境3D实时监控。</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-emerald-500 mt-1 mr-2"></i>
+                            <span><b>统一体验：</b> 建立标准化的B端设计规范。</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 角色职责与流程 -->
+        <section id="role">
+            <h2 class="text-2xl font-bold text-white mb-8 section-title">2. 角色职责与设计流程</h2>
+            <div class="glass-card p-8 rounded-2xl border-l-4 border-emerald-500">
+                <p class="text-slate-300 mb-6">
+                    <strong class="text-white">我的职责：</strong> 负责从用户调研到高保真界面设计的全链路工作，主导设计规范的制定，并协同开发团队还原设计稿。
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    <div class="p-4 bg-slate-800/50 rounded-lg">
+                        <div class="text-2xl mb-2">💎</div>
+                        <div class="font-bold text-white">发现</div>
+                        <div class="text-xs text-slate-500">实地考察/访谈</div>
+                    </div>
+                    <div class="p-4 bg-slate-800/50 rounded-lg">
+                        <div class="text-2xl mb-2">📝</div>
+                        <div class="font-bold text-white">定义</div>
+                        <div class="text-xs text-slate-500">体验地图/痛点</div>
+                    </div>
+                    <div class="p-4 bg-slate-800/50 rounded-lg">
+                        <div class="text-2xl mb-2">🎨</div>
+                        <div class="font-bold text-white">构思</div>
+                        <div class="text-xs text-slate-500">原型/评审</div>
+                    </div>
+                    <div class="p-4 bg-slate-800/50 rounded-lg">
+                        <div class="text-2xl mb-2">🚀</div>
+                        <div class="font-bold text-white">交付</div>
+                        <div class="text-xs text-slate-500">UI/测试</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 用户调研 -->
+        <section id="research">
+            <h2 class="text-2xl font-bold text-white mb-8 section-title">3. 用户与需求调研</h2>
+            <div class="space-y-4">
+                <div class="flex flex-col md:flex-row gap-6">
+                    <!-- 痛点 1 -->
+                    <div class="flex-1 glass-card p-5 rounded-xl hover:bg-slate-800 transition-colors">
+                        <h4 class="text-red-400 font-bold mb-2">❌ 信息过载</h4>
+                        <p class="text-sm text-slate-400">报警信息缺乏分级，导致关键事故处理滞后，容易淹没在常规通知中。</p>
+                    </div>
+                    <!-- 痛点 2 -->
+                    <div class="flex-1 glass-card p-5 rounded-xl hover:bg-slate-800 transition-colors">
+                        <h4 class="text-red-400 font-bold mb-2">❌ 视觉疲劳</h4>
+                        <p class="text-sm text-slate-400">旧版高亮刺眼的配色不适合24小时轮班制，容易造成调度员眼部疲劳。</p>
+                    </div>
+                    <!-- 痛点 3 -->
+                    <div class="flex-1 glass-card p-5 rounded-xl hover:bg-slate-800 transition-colors">
+                        <h4 class="text-red-400 font-bold mb-2">❌ 学习成本高</h4>
+                        <p class="text-sm text-slate-400">菜单层级过深，逻辑复杂，新员工培训周期长达2个月。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 产品结构图 -->
+        <section id="structure">
+            <h2 class="text-2xl font-bold text-white mb-8 section-title">4. 产品结构图</h2>
+            <div class="w-full bg-slate-800 rounded-2xl p-2 border border-slate-700">
+                 <!-- 这是一个占位符，实际部署时请替换为真实图片路径 -->
+                <div class="aspect-video bg-slate-900 rounded-xl flex flex-col items-center justify-center text-slate-500">
+                    <i class="fas fa-sitemap text-5xl mb-4 text-emerald-500/50"></i>
+                    <p>产品信息架构图 (IA)</p>
+                    <span class="text-xs mt-2 text-slate-600">包含：实时监控、生产调度、设备管理、安全预警</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 交互设计方案 (核心连接) -->
+        <section id="interaction" class="scroll-mt-24">
+            <h2 class="text-2xl font-bold text-white mb-8 section-title">5. 交互设计方案展示</h2>
+            
+            <div class="glass-card rounded-2xl overflow-hidden border border-emerald-500/30 shadow-lg shadow-emerald-500/10">
+                <div class="p-8 md:flex md:items-center md:justify-between bg-gradient-to-r from-slate-800 to-slate-900">
+                    <div class="mb-6 md:mb-0 md:mr-8">
+                        <h3 class="text-2xl font-bold text-white mb-2">公司内部评估系统演示</h3>
+                        <p class="text-slate-400 mb-4">
+                            针对复杂的业务逻辑，我们优化了“一键紧急制动”和“矿车调度拖拽”等核心交互。您可以点击右侧按钮查看在线高保真原型。
+                        </p>
+                        <div class="flex items-center space-x-4 text-sm text-slate-500">
+                            <span class="flex items-center"><i class="fas fa-desktop mr-2"></i> Web端适配</span>
+                            <span class="flex items-center"><i class="fas fa-bolt mr-2"></i> 实时响应</span>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0">
+                        <a href="https://youtuweb1.netlify.app/" target="_blank" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-slate-900 transition-all duration-200 bg-emerald-400 rounded-full hover:bg-emerald-300 hover:scale-105 hover:shadow-lg hover:shadow-emerald-400/50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-emerald-400 focus:ring-offset-slate-900">
+                            <span>进入交互体验</span>
+                            <i class="fas fa-external-link-alt ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- 预览图区域 (可选) -->
+                <div class="h-2 bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500"></div>
+            </div>
+        </section>
+
+        <!-- 6. UI 组件展示 -->
+        <section id="ui">
+            <h2 class="text-2xl font-bold text-white mb-8 section-title">6. UI 组件展示</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 描述 -->
+                <div class="space-y-6">
+                    <p class="text-slate-400">为了适应矿业监控环境（通常光线较暗），我们定义了一套<strong class="text-white">“暗黑工业风”</strong>的设计语言。</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-lg bg-slate-900 border border-slate-700 shadow-sm mr-4"></div>
+                            <div>
+                                <h4 class="text-white font-bold">深空灰背景</h4>
+                                <p class="text-xs text-slate-500">#0F172A - 降低屏幕眩光</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-lg bg-emerald-500 shadow-[0_0_15px_rgba(16,185,129,0.5)] mr-4"></div>
+                            <div>
+                                <h4 class="text-white font-bold">荧光绿 (正常)</h4>
+                                <p class="text-xs text-slate-500">高饱和度，确保一米视距识别</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-lg bg-red-500 shadow-[0_0_15px_rgba(239,68,68,0.5)] mr-4"></div>
+                            <div>
+                                <h4 class="text-white font-bold">警示红 (危险)</h4>
+                                <p class="text-xs text-slate-500">用于紧急制动与超标预警</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 占位图 -->
+                <div class="bg-slate-800 rounded-2xl border border-slate-700 p-4 flex items-center justify-center min-h-[200px]">
+                    <div class="text-center text-slate-500">
+                        <i class="fas fa-layer-group text-4xl mb-3"></i>
+                        <p>UI Kit / 组件库预览图</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. 成果与影响 -->
+        <section id="impact">
+            <h2 class="text-2xl font-bold text-white mb-8 section-title">7. 设计成果与影响</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-700 text-center">
+                    <div class="text-4xl font-bold text-emerald-400 mb-2">30<span class="text-xl">秒</span></div>
+                    <div class="text-slate-400 text-sm">事故预警响应时间</div>
+                    <div class="text-slate-600 text-xs mt-1">原为5分钟 (提升10倍)</div>
+                </div>
+                <div class="p-6 bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-700 text-center">
+                    <div class="text-4xl font-bold text-emerald-400 mb-2">45<span class="text-xl">%</span></div>
+                    <div class="text-slate-400 text-sm">误操作率降低</div>
+                    <div class="text-slate-600 text-xs mt-1">得益于清晰的视觉层级</div>
+                </div>
+                <div class="p-6 bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-slate-700 text-center">
+                    <div class="text-4xl font-bold text-emerald-400 mb-2">9.2<span class="text-xl">分</span></div>
+                    <div class="text-slate-400 text-sm">用户满意度</div>
+                    <div class="text-slate-600 text-xs mt-1">满分10分 (原为6.5)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. 总结与反思 -->
+        <section id="summary" class="mb-20">
+            <h2 class="text-2xl font-bold text-white mb-8 section-title">8. 总结与反思</h2>
+            <div class="bg-slate-800/50 rounded-2xl p-8 border border-slate-700">
+                <div class="mb-6">
+                    <h3 class="text-lg font-bold text-white mb-2 flex items-center">
+                        <i class="fas fa-mountain text-slate-400 mr-2"></i> 遇到的挑战
+                    </h3>
+                    <p class="text-slate-400 pl-7">
+                        如何在海量数据中保持界面的整洁度是最大的挑战。矿山系统数据维度极多，初版设计容易让用户找不到重点。
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-2 flex items-center">
+                        <i class="fas fa-lightbulb text-emerald-400 mr-2"></i> 核心反思
+                    </h3>
+                    <p class="text-slate-400 pl-7">
+                        在设计初期，我过于追求 3D 效果的酷炫，导致页面加载性能受损。后期通过优化模型面数和调整渲染逻辑，在视觉效果与系统性能之间找到了平衡。这次项目让我深刻理解到，B 端设计的美感必须服务于“效率”与“准确性”。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-slate-900 border-t border-slate-800 py-12 text-center">
+        <p class="text-slate-500 text-sm">© 2024 Design Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
